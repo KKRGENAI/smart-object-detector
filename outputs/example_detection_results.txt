@@ -1,0 +1,12 @@
+KKRGENAI Smart Object Detector
+Input image: data/sample_objects.png
+Mode: color
+
+Detected objects:
+1. red ball | confidence: 0.98 | box: x=81, y=131, w=119, h=119
+2. blue box | confidence: 0.96 | box: x=280, y=95, w=151, h=121
+3. green bottle | confidence: 0.95 | box: x=520, y=55, w=91, h=231
+4. yellow cone | confidence: 0.94 | box: x=670, y=110, w=146, h=201
+
+Saved image: outputs/detected_objects.png
+Saved report: outputs/detection_results.txt
